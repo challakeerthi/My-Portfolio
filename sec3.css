@@ -1,0 +1,48 @@
+.sec3{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: -400px;
+    gap:50px;
+    margin-bottom: 50px;
+
+}
+/* .box2{
+    width:350px;
+    height:100px;
+    border:2px solid black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding:20px;
+    border-radius: 15px;
+    
+}   */
+.skill {
+    display: grid;
+    grid-template-columns: auto auto;
+    gap:10px;
+}  
+
+.skill-1{
+    display: flex;
+    /* flex-direction: column; */
+    align-items: center;
+    /* align-items: start; */
+    gap:40px;
+    
+    
+}
+
+.skill-1 img{
+    width:30px;
+}
+/* .skill-1-2{
+    display: flex;
+    flex-direction: column;
+} */
+ .skill-1-2 > :nth-child(1){
+    font-size: 18px;
+    font-weight: 600;
+ }
+ 
